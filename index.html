@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brain Test Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>🧠 Brain Test Game</h1>
+
+        <!-- Start Screen -->
+        <div id="startScreen">
+            <p>Test your brain with tricky questions!</p>
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="hidden">
+            <div id="question" class="question"></div>
+            <input type="text" id="answerInput" placeholder="Type your answer" />
+            <div>
+                <button id="submitBtn">Submit</button>
+                <button id="hintBtn">Hint</button>
+                <button id="nextBtn" class="hidden">Next</button>
+            </div>
+            <p id="hintText" class="hint"></p>
+            <p id="feedback"></p>
+            <p class="score">Score: <span id="score">0</span></p>
+        </div>
+
+        <!-- End Screen -->
+        <div id="endScreen" class="hidden">
+            <h2>🎉 You finished the test!</h2>
+            <p>Your final score: <span id="finalScore"></span></p>
+            <button id="restartBtn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
